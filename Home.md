@@ -5,7 +5,7 @@ If you are a programmer you will be happy to hear that it's also easily extensib
 This Wiki contains all the information you will need, no matter if you are SubConvert user or programmer.
 
 ## Table of convents
-1. [Installation][Installation]
-2. [Usage][SubConvert-Usage]
-3. [Programmer guide]
-4. [License]
+1. [Installation](Installation)
+2. [Usage](SubConvert-Usage)
+3. [Programmer Guide](Programmer-Guide)
+4. [License](License)

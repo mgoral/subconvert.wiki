@@ -35,4 +35,65 @@ More complex example would consist of one boolean option and one non-boolean opt
 
 ### CLI options
 
+SubConvert CLI version options are divided into 3 groups: general options, file options and movie options. While _general options_ term is rather self explenatory, the other two not necessarily. _File options_ are related to output and input subtitle files parameters like encoding or format. _Movie options_, on the other hand, describe parameters that describe the corelation between movie and its' subtitles (_FPS_ (frames per second is a great example).
+
+One note about options description: though options variables are written in CAPITAL LETTERS, you shouldn't write them that way (it's only a convention). Example: `subconvert -t microdvd file.sub`.
+
+1. General options:
+
+    **--version**  
+    Shows SubConvert version and exits.  
+    Example: `subconvert --version`
+
+    **-h, --help**  
+    Shows built-in help which describes SubConvert usage and options. It's the latest one and always up-to-dated.  
+    Example: `subconvert --help`
+
+    **-f, --force**  
+    Forces all operations without asking (assumung yes). It is usually used when SubConvert is _asked_ to overwrite existing files.  
+    Example: `subconvert -f file.srt`
+
+    **-q, --quiet**  
+    Silence SubConvert output to the minimum; SubConvert will only ask for user input (if no **--force** option is defined).  
+    Example: `subconvert -q file.sub`
+
+    **--debug**  
+    Generate debug information. This is not used during normal workflow but if you are interested what's happening under the hood (or why that stupid MPlayer doesn't fetch FPS properly ;)), be welcome to use it. Just remember that sometimes it can even flood your console!  
+    Example: `subconvert file.sub --debug`
+
+2. File options:
+
+    **-e _ENCODING_, --encoding=_ENCODING_**  
+    Input file encoding. If no encoding is provided, SubConvert will try to guess it and if unsuccessfull, it will switch to _UTF-8_. For a list ov availabe encodings, see http://docs.python.org/library/codecs.html#standard-encodings.  
+    Note: if you know it, it's the best to provide input encoding as it will speed up SubConvert slightly and you will avoid mistakes which sometimes can occur when SubConvert fails on guessing file encoding.  
+    Example: `subconvert -e cp1251 BulgarianMovie.txt`
+
+    **--output-encoding=_OUTPUT_ENCODING_**  
+    Output file encoding. You can specify it to order SubConvert to convert file to a different encoding than the input one. By default the same encoding as the input one (either auto-detected or not) will be used. For a list ov availabe encodings, see http://docs.python.org/library/codecs.html#standard-encodings.  
+    Example: `subconvert --output-encoding utf8 PolishMovie.sub`
+
+    **-t _FORMAT_, --format=_FORMAT_**  
+    Format of output subtitles. By default _subrip_ is used. For a list of formats see: [[available formats|available-formats]].  
+    Example: `subconvert -t tmp file.sub`
+
+    **-x _EXTENSION, --extension=_EXTENSION_**  
+    All output formats have specified default file extension. For example, for SubRip we have _.srt_ and for MicroDVD _.txt_. If you don't like the default one, you can specify here your own (without a leading _dot_).  
+    Note: the extension which is specified here will be used for all output files.  
+    Example: `subconvert -x ext4 FileSystemMovie.sub`
+
+3. Movie options:
+
+    **--fps=_FPS_**  
+    Specify movie (and also subtitles for the movie) frames per second. Default value is 25. You can provide here any number bigger than 0 and given by a finite decimal representation (_dot separated_).  
+    Example: `subconvert --fps 12.3456 file.sub`
+
+    **-A, --auto-fps**  
+    Order SubConvert to use MPlayer to automatically get FPS information from a movie. The selected movie must be provieded through a **--video** parameter or must have the same filename base as subtitle file and one of the common extensions (like _.avi_, _.mp4_). Most extensions that MPlayer support are also supported (if you notice any extension that is supported by MPlayer and not by SubConvert, please report that issue).  
+    Example: `subconvert -A "Margaret Thatcher Great Speeches [FR].sub"`
+
+    **-v _MOVIE_FILE_, --video=_MOVIE_FILE_**  
+    Automatically get FPS from a _MOVIE_FILE_.  
+    Note: you don't have to use **--auto-fps** option when **--video** is used. Also, _MOVIE_FILE_ doesn't need to have the same basename as subtitle file.  
+    Example: `subconvert --video Margaret\ Thatcher\ Great\ Speeches\ [FR].avi file.sub`
+
 ### GUI options 

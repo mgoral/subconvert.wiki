@@ -57,7 +57,7 @@ One note about options description: though options variables are written in CAPI
     Silence SubConvert output to the minimum; SubConvert will only ask for user input (if no **--force** option is defined).  
     Example: `subconvert -q file.sub`
 
-    **-g, --gui88
+    **-g, --gui**  
     Run SubConvert in GUI mode (exact to subconvert-gui without any options).
     Example: `subconvert -g file.txt`
 
@@ -101,3 +101,21 @@ One note about options description: though options variables are written in CAPI
     Example: `subconvert --video Margaret\ Thatcher\ Great\ Speeches\ [FR].avi file.sub`
 
 ### GUI options 
+
+1. General options:
+
+    **--version**  
+    Shows SubConvert version and exits.  
+    Example: `subconvert-gui --version`
+
+    **-h, --help**  
+    Shows built-in help which describes SubConvert usage and options. It's the latest one and always up-to-dated.  
+    Example: `subconvert-gui --help`
+
+    **--debug**  
+    Generate debug information. See CLI `--debug` option description for details.  
+    Example: `subconvert-gui file.sub --debug`
+
+    **--keep-logs**  
+    In normal workflow SubConvert will only keep latest log for a single file. If this switch is on, older logs will be kept. Logs for individual files are available after double-click on them on the list.
+    Example: `subconvert-gui --keep-logs file.txt`

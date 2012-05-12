@@ -4,8 +4,8 @@ SubConvert will automatically detect a subtitle format in a given subtitle file.
 
 # Allowed SubConvert formats:
 
-* subrip
-* microdvd
-* mpl2
-* subviewer
-* tmp
+* [[subrip|SubRip]]
+* [[microdvd|MicroDVD]]
+* [[mpl2|MPL2]]
+* [[subviewer|Subviewer]]
+* [[tmp|TMP]]

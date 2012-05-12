@@ -57,6 +57,10 @@ One note about options description: though options variables are written in CAPI
     Silence SubConvert output to the minimum; SubConvert will only ask for user input (if no **--force** option is defined).  
     Example: `subconvert -q file.sub`
 
+    **-g, --gui88
+    Run SubConvert in GUI mode (exact to subconvert-gui without any options).
+    Example: `subconvert -g file.txt`
+
     **--debug**  
     Generate debug information. This is not used during normal workflow but if you are interested what's happening under the hood (or why that stupid MPlayer doesn't fetch FPS properly ;)), be welcome to use it. Just remember that sometimes it can even flood your console!  
     Example: `subconvert file.sub --debug`

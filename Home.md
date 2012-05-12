@@ -2,7 +2,7 @@ This is **SubConvert** Wiki! SubConvert is a simple Python application which is 
 
 If you are a programmer you will be happy to hear that it's also easily extensible to provide support to additional formats!
 
-This Wiki contains all the [[usage]] information you will need, no matter if you are SubConvert user or programmer.
+This Wiki contains all the [[usage]] information you will need, no matter if you are SubConvert user or a programmer.
 
 ## Table of convents
 1. [[Installation|Installation]]

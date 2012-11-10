@@ -23,7 +23,7 @@ which has more than one line.
 ```
 
 ## Notes:
-* SubConvert format name: subrip
+* Subconvert format name: subrip
 * Default file extension: srt
 * Format type: time (miliseconds precision)
 * Text formatting: probably not supported officially by a subtitle standard but most of applications implement formatting that imitates HTML tags (\<i>Italics\</i>, \<b>Bold\</b>, \<u>Underscore\</u>). SubConvert supports this kind of text formatting too.

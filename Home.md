@@ -7,5 +7,6 @@ This Wiki contains all the [[usage]] information you will need, no matter if you
 ## Table of convents
 1. [[Installation|Installation]]
 2. [[Usage|usage]]
-3. [[Programmer Guide|Programmer-Guide]]
-4. [[License|License]]
+3. [[Available Formats]]
+4. [[Programmer Guide|Programmer-Guide]]
+5. [[License|License]]

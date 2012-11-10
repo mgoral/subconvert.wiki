@@ -2,9 +2,7 @@
 
 ```
 {0}{25}This is first subtitle.
-
-{26}{37}
-This is a simple Micro DVD file|which has more than one line.
+{26}{37}This is a simple Micro DVD file|which has more than one line.
 ```
 
 ## Notes:

@@ -10,4 +10,4 @@
 * SubConvert format name: microdvd
 * Default file extension: sub
 * Format type: frame
-* Text formatting: yes. Markers that indicate formatting are placed in the beginning of the new line. Subconvert supports three of them: {y:i}italics, {y:b}bold, {y:u}underline. They can be combined.
+* Text formatting: yes. Markers that indicate formatting are placed in the beginning of the new line. Subconvert supports three of them: italics ```{y:i}```, bold ```{y:b}``` and underline ```{y:u}```. They can be combined.

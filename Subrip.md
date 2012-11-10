@@ -1,5 +1,3 @@
-# SubRip
-
 ## Looks like:
 
 ```

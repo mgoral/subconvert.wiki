@@ -1,7 +1,8 @@
 ## Looks like:
 
 ```
-\[INFORMATION\]
+
+[INFORMATION]
 [TITLE]A typical subtitle
 [AUTHOR]
 [SOURCE]

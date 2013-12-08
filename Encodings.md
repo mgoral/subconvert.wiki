@@ -1,4 +1,4 @@
-Available file encodings are:
+Available file encodings are (in alphabetical order):
 
 * ascii
 * big5

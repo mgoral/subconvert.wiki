@@ -6,6 +6,7 @@
 * `gettext`
 
 ### Build dependencies
+These dependencies are only valid if you do not have pre-generated `configure` script in your Subconvert download.
 * `autotools` (`autoconf` + `automake`)
 * `intltool`
 * `pyrcc4` (comes with `pyqt4-dev-tools`)

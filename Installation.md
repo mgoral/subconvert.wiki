@@ -1,6 +1,8 @@
 *NOTE*: Since version 1.0.0 Subconvert installation procedure changes. Previous `install.sh` script has been replaced with `autotools`. Currently Subconvert uses standard `autotools` build and installation procedure.
 
 ### Preparing a build system
+*NOTE: you can skip this step if you downloaded a release package (i.e. `configure` script already exists).*
+
 In Subconvert directory you should find `autogen.sh` script which prepares a build system. To run it you need `autotools` (specifically `autoconf` and `automake`) and `intltool` installed on your system. When it's done, `autogen` will display *Quick Install Reference*.
 
 ```

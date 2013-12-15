@@ -8,5 +8,6 @@ This Wiki contains all the [[usage]] information you will need, no matter if you
 1. [[Installation|Installation]]
 2. [[Usage|usage]]
 3. [[Supported Subtitle Formats|Available-Formats]]
-4. [[Programmer Guide|Programmer-Guide]]
-5. [[License|License]]
+4. [[FAQ]]
+5. [[Programmer Guide|Programmer-Guide]]
+6. [[License|License]]

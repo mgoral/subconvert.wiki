@@ -1,4 +1,4 @@
-[There are no icons in menus or context menus. How to fix it?](https://github.com/mgoral/subconvert/wiki/FAQ#there-are-no-icons-in-menus-or-context-menus-how-to-fix-it)
+1. [There are no icons in menus or context menus. How to fix it?](https://github.com/mgoral/subconvert/wiki/FAQ#there-are-no-icons-in-menus-or-context-menus-how-to-fix-it)
 
 #### **There are no icons in menus or context menus. How to fix it?**
 

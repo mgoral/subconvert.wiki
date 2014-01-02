@@ -1,4 +1,4 @@
-**REMEMBER**: You can always get a brief (but up-to-date) explanation of all options by calling `subconvert --help`.
+**REMEMBER**: You can always get a brief, up-to-date explanation of all Subconvert options by calling `subconvert --help`.
 
 ### Starting Subconvert
 

@@ -8,7 +8,7 @@ First tab is always a **file list**. You cannot close it or move it. It contains
 
 Next tabs (second one, third one and so on) contain **opened subtitle files**. New tabs are not opened by default. To *open* a file in a new tab double click it on a file list. To open a file in new tab in background middle-click it.
 
-Above file list there's a **video player** panel. It shows currently opened video file and its state. You can toggle its visibility with `View/Movie player`.
+Above the file list there's a **video player** panel. It shows currently opened video file and its state. You can toggle its visibility with `View/Movie player`.
 
 On the left there's a **subtitle panel**. It displays informations about subtitles opened in a current tab.
 

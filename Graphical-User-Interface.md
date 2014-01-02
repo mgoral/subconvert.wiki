@@ -1,6 +1,6 @@
 ### Window layout
 
-Main Subconvert window consists several of tabs and panels. 
+Main Subconvert window consists of several of tabs and panels. 
 
 ![File list](https://raw.github.com/mgoral/images/master/subconvert/filelist.png)
 

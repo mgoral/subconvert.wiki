@@ -12,7 +12,7 @@ $ ln -s YOUR_THEME hicolor
 
 #### **What is the output file extended syntax?**
 
-Output file extended syntax is an easy way to use input file basename or extension. Just type `%f` to insert input file basename anywhere and `%e` to insert its extension. Just remember that `%f` inserts only *file* basename, not its whole path.
+Output file extended syntax is an easy way to use input file basename or extension in output file paths. Just type `%f` to insert input file basename anywhere and `%e` to insert its extension. Just remember that `%f` inserts only *file* basename, not its whole path.
 
 Suppose that we have a following file: `/home/alice/subtitles/video_sub.txt`. In that case `%f` will be "video_sub" and `%e` will be "txt".
 

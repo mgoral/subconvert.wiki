@@ -19,7 +19,7 @@ Suppose that we have a following file: `/home/alice/subtitles/video_sub.txt`. In
 If Alice had rights to write in bob's home directory, the following example would create a file in his directory:
 
 ```
-subconvert -c /home/alice/subtitles/video_sub.txt -o "/home/bob/gifts_from_alice/prefix_%f.%e_bck"
+$ subconvert -c /home/alice/subtitles/video_sub.txt -o "/home/bob/gifts_from_alice/prefix_%f.%e_bck"
 
 /home/alice/subtitles/video_sub.txt -> /home/bob/gifts_from_alice/prefix_video_sub.srt_bck
 ```

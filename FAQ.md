@@ -1,4 +1,5 @@
 1. [There are no icons in menus or context menus. How to fix it?](https://github.com/mgoral/subconvert/wiki/FAQ#there-are-no-icons-in-menus-or-context-menus-how-to-fix-it)
+2. [What is the output file extended syntax?](https://github.com/mgoral/subconvert/wiki/FAQ#what-is-the-output-file-extended-syntax)
 
 #### **There are no icons in menus or context menus. How to fix it?**
 
@@ -7,4 +8,18 @@ It looks like it's Qt issue (fixed for Qt5, but there are some other issues with
 ```
 $ cd ~/.icons
 $ ln -s YOUR_THEME hicolor
+```
+
+#### **What is the output file extended syntax?**
+
+Output file extended syntax is an easy way to use input file basename or extension. Just type `%f` to insert input file basename anywhere and `%e` to insert its extension. Just remember that `%f` inserts only *file* basename, not its whole path.
+
+Suppose that we have a following file: `/home/alice/subtitles/video_sub.txt`. In that case `%f` will be "video_sub" and `%e` will be "txt".
+
+If Alice had rights to write in bob's home directory, the following example would create a file in his directory:
+
+```
+subconvert -c /home/alice/subtitles/video_sub.txt -o "/home/bob/gifts_from_alice/prefix_%f.%e_bck"
+
+/home/alice/subtitles/video_sub.txt -> /home/bob/gifts_from_alice/prefix_video_sub.srt_bck
 ```

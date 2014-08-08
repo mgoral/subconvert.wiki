@@ -14,6 +14,8 @@ $ ln -s YOUR_THEME hicolor
 
 Output file extended syntax is an easy way to use input file basename or extension in output file paths. Just type `%f` to insert input file basename anywhere and `%e` to insert its extension. Just remember that `%f` inserts only *file* basename, not its whole path.
 
+If there are two or more input files, above substitution will be performed for each of them, i.e. multiple output subtitles will be saved to disk.
+
 Suppose that we have a following file: `/home/alice/subtitles/video_sub.txt`. In that case `%f` will be "video_sub" and `%e` will be "txt".
 
 If Alice had rights to write in bob's home directory, the following example would create a file in his directory:

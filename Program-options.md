@@ -1,9 +1,13 @@
+### Table of contents:
+
 1. [Specify output files](https://github.com/mgoral/subconvert/wiki/Program-options#specify-output-files)
 2. [Change subtitles format](https://github.com/mgoral/subconvert/wiki/Program-options#change-subtitles-format)
 3. [Specify or change file encoding](https://github.com/mgoral/subconvert/wiki/Program-options#specify-or-change-file-encoding)
 4. [Use Property File](https://github.com/mgoral/subconvert/wiki/Program-options#use-property-file)
 5. [Specify number of frames](https://github.com/mgoral/subconvert/wiki/Program-options#specify-number-of-frames)
 6. [Other options](https://github.com/mgoral/subconvert/wiki/Program-options#other-options)
+
+***
 
 The most simple Subconvert call contains only list of files to be opened:
 

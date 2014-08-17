@@ -47,7 +47,6 @@ Examples:
 $ subconvert -c sub.srt -t subviewer
 ```
 
-
 ### Specify or change file encoding
 
 ```
@@ -71,4 +70,90 @@ Examples:
 $ subconvert -c -e windows-1250 -E iso-885902 sub.srt
 ```
 
-**(TBD)**
+### Change subtitles format
+
+```
+-t FMT, --format FMT
+```
+
+Subconvert can automatically change your subtitles from one format to the other (e.g. from Subrip to Micro DVD). All newly created files will be saved in a specified format. If this option is not used, subtitles format won't be changed from the original one.
+
+For a list of available subtitle formats, see [[available formats]] page.
+
+Examples:
+
+```
+$ subconvert -c -t tmp mpl2 subtitles.txt
+```
+
+### Use Property Files
+
+```
+-p PFILE, --property-file PFILE
+```
+
+Property Files is a nice feature that allows you to easily use frequently used options. Say, most of time you convert subtitles to a one specific encoding and format. It means that each time you'd have to type those options by hand (or create an alias). With Property Files you don't have to do that because you can group these options in a single file and ask Subconvert to use it instead. For more informations see [[Property Files]] page.
+
+Examples:
+
+```
+$ subconvert -c -p my_properties.spf subtitles.txt
+```
+
+### Specify number of frames
+
+```
+-A, --auto-fps
+--fps NO
+-v VIDEO, --video VIDEO
+```
+
+Without FPS value converting between time-based and frame-based subtitles (e.g. Subrip -> Micro DVD) is impossible. That's why Subconvert employs several methods of obtaining this crucial value from a movie associated with subtitles.
+
+By default Subconvert won't try to find number of movie frames but will use some default number instead. If you wish to manually pass this value to Subconvert, you'll have to use `--fps` switch. Let's say that you'd like to use '23.976' as your FPS value:
+
+```
+$ alias subconvert="subconvert -t microdvd"  # assume for all examples
+                                             # in this section that we'd like
+                                             # to convert from subrip to microdvd
+
+$ subconvert -c --fps 23.976 subtitles.srt
+```
+
+This method is tedious and error prone (you'd have to use another program to get FPS). That's why you can specify a movie file for each of your subtitles. What is more, you can use similar syntax to the "output file syntax" (see above): `%f` will be replaced with a subtitle file name and `%e` with extension (although using %e is not very useful):
+
+```
+$ subconvert -c -v "%f.avi" sub1.srt sub2.srt  # will search for
+                                               # sub1.avi and sub2.avi
+
+# subconvert -c -v common_video.avi sub1.srt sub2.srt  # for both subtitles
+                                                       # FPS of common_video.avi
+                                                       # will be used
+```
+
+But probably the most common case is when subtitles and a video share a file name (and are placed in the same directory). In this case you can simply use `-A` option and Subconvert will try to automatically find a video matching your subtitles:
+
+```
+$ ls
+sub1.avi  sub1.srt  sub2.srt  sub2.mp4  sub3.srt  sub3.mpg
+
+$ subconvert -c *.srt -A  # will match and get FPS this way:
+                          # sub1.srt -> sub1.avi
+                          # sub2.srt -> sub2.mp4
+                          # sub3.srt -> sub3.mpg
+```
+
+### Other options:
+
+```
+-f, --force      assume 'yes' when Subconvert would normally ask for your permission
+                 (e.g. whether to overwrite existing file or not)
+
+--debug          show some debug prints. Useful for developer or when issuing a bug.
+--quiet          the opposite of '--debug'. Subconvert will print only when there's a
+                 critical error of some kind.
+
+--help           displays a built-in help with a summary of all Subconvert options.
+
+--version        displays used version of Subconvert
+```

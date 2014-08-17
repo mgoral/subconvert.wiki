@@ -1,3 +1,10 @@
+1. [Specify output files](https://github.com/mgoral/subconvert/wiki/Program-options#specify-output-files)
+2. [Change subtitles format](https://github.com/mgoral/subconvert/wiki/Program-options#change-subtitles-format)
+3. [Specify or change file encoding](https://github.com/mgoral/subconvert/wiki/Program-options#specify-or-change-file-encoding)
+4. [Use Property File](https://github.com/mgoral/subconvert/wiki/Program-options#use-property-file)
+5. [Specify number of frames](https://github.com/mgoral/subconvert/wiki/Program-options#specify-number-of-frames)
+6. [Other options](https://github.com/mgoral/subconvert/wiki/Program-options#other-options)
+
 The most simple Subconvert call contains only list of files to be opened:
 
 ```
@@ -37,7 +44,9 @@ $ subconvert -c sub1.srt sub2.txt -o prefix_%f.%e_suffix  # results with prefix_
 -t FMT, --format FMT
 ```
 
-Probably the most important Subconvert feature (the one it got its name from) is *converting* from one type of subtitles to the other one (like from Subrip to Micro DVD). While input file format is automatically detected, to change it you have to explicitly call it.
+Probably the most important Subconvert feature (the one it got its name from) is *converting* from one type of subtitles to the other one (like from Subrip to Micro DVD). While input file format is automatically detected, to change it you have to name it.  All newly created files will be saved in a specified format. If this option is not used, subtitles format won't be changed from the original one.
+
+For a list of available subtitle formats, see [[available formats]] page.
 
 There are several available subtitle formats. Each of them has a specific code that can be used. For a list consult the [[Available formats]] page.
 
@@ -70,23 +79,7 @@ Examples:
 $ subconvert -c -e windows-1250 -E iso-885902 sub.srt
 ```
 
-### Change subtitles format
-
-```
--t FMT, --format FMT
-```
-
-Subconvert can automatically change your subtitles from one format to the other (e.g. from Subrip to Micro DVD). All newly created files will be saved in a specified format. If this option is not used, subtitles format won't be changed from the original one.
-
-For a list of available subtitle formats, see [[available formats]] page.
-
-Examples:
-
-```
-$ subconvert -c -t tmp mpl2 subtitles.txt
-```
-
-### Use Property Files
+### Use Property File
 
 ```
 -p PFILE, --property-file PFILE

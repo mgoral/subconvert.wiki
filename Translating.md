@@ -26,4 +26,4 @@ For a list of ISO 639-1 and ISO 639-2 language codes to use in above commands, s
 
 ### Updating existing translations
 
-`make update-po` should result in `subconvert.pot` created and merged into all `.po` files in `po` directory. Ignore all languages but the one you'd like to translate to. When you're done editing it with your editor of choice (like Vim, Emacs or Poedit), run `make update-po` again, commit changes and create a pull request.
+`make update-po` (run inside "po" directory) should result in `subconvert.pot` created and merged into all `.po` files in `po` directory. Ignore all languages but the one you'd like to translate to. When you're done editing it with your editor of choice (like Vim, Emacs or Poedit), run `make update-po` again, commit changes and create a pull request.

@@ -5,6 +5,10 @@
 
 Check the value of `$XDG_CURRENT_DESKTOP`. It should be set for most environments for Qt to correctly search for icon paths. Correct, registered environments are specified here: http://standards.freedesktop.org/menu-spec/latest/apb.html (with GNOME, KDE or XFCE probably being the most popular).
 
+```
+$ export XDG_CURRENT_DESKTOP=GNOME
+```
+
 _[DEPRECATED] Below answer is left as historical reference._
 
 It looks like it's Qt issue (fixed for Qt5, but there are some other issues with that version). Qt doesn't search for icon themes specified in `~/.gtkrc-2.0` and it falls back to `hicolor` icon theme which usually doesn't contain needed icons. Easy hack/fix for this is to create a symlink for your icons theme:

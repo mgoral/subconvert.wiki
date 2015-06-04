@@ -1,6 +1,6 @@
 ### Runtime dependencies
 * `Python 3.2+`
-* `python3-pyqt4`
+* `python3-pyqt5`
 * `python3-chardet`
 * `MPlayer`
 * `gettext`
@@ -9,7 +9,7 @@
 These dependencies are only valid if you do not have pre-generated `configure` script in your Subconvert download.
 * `autotools` (`autoconf` + `automake`)
 * `intltool`
-* `pyrcc4` (comes with `pyqt4-dev-tools`)
+* `pyrcc5` (comes with `pyqt5-dev-tools`)
 
 ### Running tests
 * `python3-nose`

@@ -1,5 +1,3 @@
-**REMEMBER:** Always translate HEAD of [`dev`](https://github.com/mgoral/subconvert/tree/dev) branch! It's where all development goes. Subconvert uses `master` only for releases.
-
 ### Preparing environment
 
 To generate `.pot` file which contains all translatable strings, call:
